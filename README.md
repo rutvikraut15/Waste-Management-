@@ -1,2 +1,2 @@
 # Waste-Management-
-ML-based sustainability analysis system using Python and Scikit-learn. Implements an SVM (RBF kernel) to classify structured data and detect patterns. Matplotlib visualizes decision boundaries for clear interpretation. Developed in Jupyter Notebook to support data-driven waste management decisions.
+This project is a Machine Learning–based sustainability analysis system built using Python and Scikit-learn. It uses a Support Vector Machine (SVM) with an RBF kernel to classify structured data and identify meaningful patterns. Matplotlib is used to visualize decision boundaries for clear interpretation. Developed in Jupyter Notebook, the project highlights how data-driven modeling can support smarter decisions in waste management and sustainable living.
